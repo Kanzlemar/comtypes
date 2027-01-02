@@ -135,8 +135,8 @@ Accessing properties
 Typelibraries
 *************
 
-Troubleshooting Stale or Broken Generated Modules
-+++++++++++++++++++++++++++++++++++++++++++++++++
+Properties with arguments (named properties)
+--------------------------------------------
 
 If you encounter issues with generated modules, such as missing methods or
 incorrect signatures, it is often because the generated code is stale. You
