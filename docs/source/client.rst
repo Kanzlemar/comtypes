@@ -336,7 +336,7 @@ COM events
 **********
 
 Troubleshooting Stale or Broken Generated Modules
-+++++++++++++++++++++++++++++++++++++++++++++++++
+---------------------------------------------------
 
 When type libraries change or when generated wrapper modules become
 corrupted or stale, |comtypes| may fail to load them correctly or
