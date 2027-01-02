@@ -142,13 +142,10 @@ If you encounter issues with generated modules, you can try deleting the
 ``comtypes.gen`` directory. This forces ``comtypes`` to regenerate the
 wrappers from the type library, which can resolve issues caused by stale or
 corrupted files.
-
-
 Properties with arguments can be accessed using index notation.
-The following example starts Excel, creates a new workbook, and
-accesses the contents of some cells in the ``xlRangeValueDefault``
-format (this code has been tested with version 2402 build
-16.0.17328.20670):
+The following example starts Excel, creates a new workbook, and accesses the
+contents of some cells in the ``xlRangeValueDefault`` format (this code has
+been tested with version 2402 build 16.0.17328.20670):
 
 .. doctest::
     :skipif: NO_EXCEL
@@ -157,12 +154,7 @@ format (this code has been tested with version 2402 build
     >>> xl.Workbooks.Add()  # doctest: +ELLIPSIS
     <POINTER(_Workbook) ptr=... at ...>
     >>> from comtypes.gen.Excel import xlRangeValueDefault
-    >>> xl.Range["A1", "C1"].Value[xlRangeValueDefault] = (10, '20', 31.
-
--
-
-If you encounter issues with generated modules, you can try deleting the
-``comtypes.gen`` directory. This forces ``comtypes`` to regenerate the
+    >>> xl.Range["A1", "C1"].Value[xlRangeValueDefault] = (10, '20', 31.)
 wrappers from the type library, which can resolve issues caused by stale or
 corrupted files..
 
