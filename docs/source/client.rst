@@ -138,6 +138,8 @@ Typelibraries
 Properties with arguments (named properties)
 --------------------------------------------
 
+
+
 Properties with arguments can be accessed using index notation.
 The following example starts Excel, creates a new workbook, and
 accesses the contents of some cells in the ``xlRangeValueDefault``
