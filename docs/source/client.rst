@@ -143,8 +143,6 @@ If you encounter issues with generated modules, you can try deleting the
 wrappers from the type library, which can resolve issues caused by stale or
 corrupted files.
 
-Properties with arguments (named properties)
---------------------------------------------
 
 Properties with arguments can be accessed using index notation.
 The following example starts Excel, creates a new workbook, and
