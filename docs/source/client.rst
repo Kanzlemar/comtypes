@@ -135,19 +135,6 @@ Accessing properties
 Typelibraries
 *************
 
-Troubleshooting Stale or Broken Generated Modules
-++++++++++++++++++++++++++++++++++++++++++++++++
-
-If you encounter issues with generated modules, such as missing methods or
-incorrect signatures, it is often because the generated code is stale. You can
-force regeneration by deleting the ``comtypes.gen`` directory or the specific
-module file within it. The next time you import the module, |comtypes| will
-regenerate it from the type library.
-
-Properties with arguments (named properties)
---------------------------------------------
-
-
 Properties with arguments (named properties)
 --------------------------------------------
 
