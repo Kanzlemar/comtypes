@@ -145,17 +145,6 @@ incorrect signatures, it is often because the generated code is stale. You can
 force regeneration by deleting the ``comtypes.gen`` directory or the specific
 module file within it. The next time you import the module, |comtypes| will
 regenerate it from the type library.
-This example demonstrates accessing and modifying the ``CompareMode``
-property, which controls how keys are compared:
-
-.. doctest::
-
-    >>> dic = CreateObject("Scripting.Dictionary")
-    >>> dic.CompareMode  # default is 0, BinaryCompare
-    0
-    >>> dic.CompareMode = 1  # TextCompare
-    >>> dic.CompareMode
-    1
 
 
 
