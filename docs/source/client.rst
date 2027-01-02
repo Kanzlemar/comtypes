@@ -135,6 +135,14 @@ Accessing properties
 Typelibraries
 *************
 
+Troubleshooting Stale or Broken Generated Modules
+++++++++++++++++++++++++++++++++++++++++++++++++
+
+If you encounter issues with generated modules, you can try deleting the
+``comtypes.gen`` directory. This forces ``comtypes`` to regenerate the
+wrappers from the type library, which can resolve issues caused by stale or
+corrupted files.
+
 Properties with arguments (named properties)
 --------------------------------------------
 
