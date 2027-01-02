@@ -146,6 +146,9 @@ corrupted files.
 Properties with arguments (named properties)
 --------------------------------------------
 
+Properties with arguments (named properties)
+--------------------------------------------
+
 Properties with arguments can be accessed using index notation.
 The following example starts Excel, creates a new workbook, and
 accesses the contents of some cells in the ``xlRangeValueDefault``
@@ -159,7 +162,7 @@ format (this code has been tested with version 2402 build
     >>> xl.Workbooks.Add()  # doctest: +ELLIPSIS
     <POINTER(_Workbook) ptr=... at ...>
     >>> from comtypes.gen.Excel import xlRangeValueDefault
-    >>> xl.Range["A1", "C1"].Value[xlRangeValueDefault] = (10,'20',31.4)
+    >>> xl.Range["A1", "C1"].Value[xlRangeValueDefault] = (10, '20', 31.4)
 
 Troubleshooting Stale or Broken Generated Modules
 +++++++++++++++++++++++++++++++++++++++++++++++++
