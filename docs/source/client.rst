@@ -138,7 +138,7 @@ Typelibraries
 .. _troubleshooting-generated-modules:
 
 Troubleshooting Stale or Broken Generated Modules
-+++++++++++++++++++++++++++++++++++++++++++++++++
+-------------------------------------------------
 
 If you encounter issues with generated modules, such as missing methods or
 incorrect signatures, it is often because the generated code is stale. You can
