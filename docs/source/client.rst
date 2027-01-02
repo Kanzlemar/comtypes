@@ -135,7 +135,8 @@ Accessing properties
 Typelibraries
 *************
 
-
+Troubleshooting Stale or Broken Generated Modules
++++++++++++++++++++++++++++++++++++++++++++++++++
 
 If you encounter issues with generated modules, you can try deleting the
 ``comtypes.gen`` directory. This forces ``comtypes`` to regenerate the
@@ -160,8 +161,7 @@ format (this code has been tested with version 2402 build
     >>> from comtypes.gen.Excel import xlRangeValueDefault
     >>> xl.Range["A1", "C1"].Value[xlRangeValueDefault] = (10, '20', 31.
 
-Troubleshooting Stale or Broken Generated Modules
--------------------------------------------------
+-
 
 If you encounter issues with generated modules, you can try deleting the
 ``comtypes.gen`` directory. This forces ``comtypes`` to regenerate the
